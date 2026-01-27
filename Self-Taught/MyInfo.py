@@ -1,0 +1,1 @@
+print("Name: Taketoshi Miyamoto\nDate of Birth: May 17th, 2008\nAddress: 64 Ternhill Crescent\nEmail: miyamoto26@smcsmail.com\nPhone Number: 4379910517")
